@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My NGO - Home</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+    }
+    header {
+      background: #2c3e50;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background: #34495e;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .hero {
+      background: url('https://source.unsplash.com/1600x600/?charity,community') no-repeat center center/cover;
+      height: 400px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #fff;
+      text-align: center;
+    }
+    .hero h1 {
+      font-size: 3rem;
+      background: rgba(0,0,0,0.6);
+      padding: 20px;
+      border-radius: 10px;
+    }
+    section {
+      padding: 40px;
+    }
+    .projects, .about, .contact, .donate {
+      background: #f4f4f4;
+      margin: 20px 0;
+      padding: 20px;
+      border-radius: 10px;
+    }
+    footer {
+      background: #2c3e50;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      margin-top: 20px;
+    }
+    .btn {
+      display: inline-block;
+      background: #e74c3c;
+      color: #fff;
+      padding: 10px 20px;
+      margin-top: 10px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .btn:hover {
+      background: #c0392b;
+    }
+    form input, form button {
+      padding: 10px;
+      margin: 5px 0;
+      width: 100%;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    form button {
+      background: #27ae60;
+      color: #fff;
+      border: none;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    form button:hover {
+      background: #1e8449;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>My NGO</h1>
+    <p>Together for a Better Future</p>
+  </header>
+
+  <nav>
+    <a href="#about">About Us</a>
+    <a href="#projects">Projects</a>
+    <a href="#donate">Donate</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section class="hero">
+    <h1>Making a Difference in Our Community</h1>
+  </section>
+
+  <section id="about" class="about">
+    <h2>About Us</h2>
+    <p>Rasha Educational Trust (RET) is a non-profit organization dedicated to promoting education and supporting developmental initiatives for underprivileged Muslims. Our mission is to contribute meaningfully towards improving access to quality education and spreading knowledge within economically weaker sections of Indian Muslim society. We strongly believe that lack of education lies at the core of many challenges faced by the community.
+
+This gap in education continues to be a major obstacle to progress and a better quality of life. RET is committed to addressing this challenge by focusing on sustainable and long-term solutions rather than temporary relief. Our goal is to empower individuals with the tools and opportunities they need to improve their lives and uplift their communities. That is why RET’s projects emphasize planned human and social development, aiming for lasting impact instead of one-time charity.</p>
+  </section>
+
+  <section id="projects" class="projects">
+    <h2>Our Projects</h2>
+    <ul>
+      <li>📚 Education programs for underprivileged children</li>
+      <li>🏥 Free health check-up camps</li>
+      <li>🌱 Environmental awareness campaigns</li>
+    </ul>
+  </section>
+
+  <section id="donate" class="donate">
+    <h2>Support Us</h2>
+    <p>Your contribution helps us continue our work and reach more people in need.</p>
+    
+    <!-- PayPal Donation Form -->
+    <form action="https://www.paypal.com/donate" method="post" target="_blank">
+      <!-- Replace with your NGO’s PayPal Business ID -->
+      <input type="hidden" name="business" value="your-paypal-business-id">
+      <input type="hidden" name="no_recurring" value="0">
+      <input type="hidden" name="currency_code" value="USD">
+      <label for="amount">Donation Amount (USD):</label>
+      <input type="number" name="amount" id="amount" placeholder="Enter amount" required>
+      <button type="submit">Donate with PayPal</button>
+    </form>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p>Email: Rasha Education Trust@gmail.com
+    <p>Phone: +91 8868082786</p>
+    <p>Address: 853 M, Welcome Vihar Colony, Saharanpur, India</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 My NGO. All rights reserved.</p>
+  </footer>
+</body>
+</html>
